@@ -14,7 +14,7 @@ URL: https://brandops.shop  |  WhatsApp: +91 93548 52701 / +971 55 759 0282  |  
 - notmade.in and notmade.ae footer: "Built by BrandOps" linking to https://brandops.shop (best free backlink you own)
 
 ## 2. Directories (free profiles)
-Clutch, GoodFirms, DesignRush, Sortlist, Upwork Agency, LinkedIn Company Page, Crunchbase, Product Hunt (launch "BrandOps AI studio"), Behance, Dribbble (show Notmade app), AngelList/Wellfound, Justdial, Sulekha, IndiaMART (India); Yellow Pages UAE, Dubai Chamber directory, Connect.ae, ZoomInfo (UAE)
+Clutch, GoodFirms, DesignRush, Sortlist, Upwork Agency, LinkedIn Company Page, Crunchbase, Product Hunt (launch "BrandOps: websites and apps built using AI"), Behance, Dribbble (show Notmade app), AngelList/Wellfound, Justdial, Sulekha, IndiaMART (India); Yellow Pages UAE, Dubai Chamber directory, Connect.ae, ZoomInfo (UAE)
 
 ## 3. Content links
 - Post each /guides article on LinkedIn, Medium and Quora (answer real "how to sell on Amazon.ae from India" questions with the link)
