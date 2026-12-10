@@ -1,5 +1,5 @@
 /* BrandOps shared style for sub-pages: bold pastel, thick outlines, hard shadows */
-:root{--ink:#2B2550;--cream:#FFFBF5;--sky:#C9E4FF;--butter:#FFEFB0;--rose:#FFD6E7;--mint:#CDF2E0;--lav:#E0D6FF;--peach:#FFDCC7;--muted:#4A4A55;--sh:6px 6px 0 var(--ink);--bd:3px solid var(--ink);--burst:polygon(50% 0%,63% 16%,82% 7%,81% 29%,100% 31%,89% 50%,100% 69%,81% 71%,82% 93%,63% 84%,50% 100%,37% 84%,18% 93%,19% 71%,0% 69%,11% 50%,0% 31%,19% 29%,18% 7%,37% 16%)}
+:root{--ink:#2B2550;--cream:#FFFBF5;--sky:#B9DCFF;--butter:#FFE585;--rose:#FFC4DE;--mint:#B5EDD3;--lav:#D5C7FF;--peach:#FFCFB0;--muted:#4A4A55;--sh:6px 6px 0 var(--ink);--bd:3px solid var(--ink);--burst:polygon(50% 0%,63% 16%,82% 7%,81% 29%,100% 31%,89% 50%,100% 69%,81% 71%,82% 93%,63% 84%,50% 100%,37% 84%,18% 93%,19% 71%,0% 69%,11% 50%,0% 31%,19% 29%,18% 7%,37% 16%)}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font-family:'Poppins',system-ui,sans-serif;font-weight:500;background:var(--cream);color:var(--ink);line-height:1.65;overflow-x:clip}
@@ -88,3 +88,10 @@ footer.f .logo i{background:var(--butter)}
 .phero.nodeco::after{display:none}
 @media(max-width:700px){.phero::after{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* light pastel footer */
+footer.f{background:var(--lav);color:var(--ink);border-top:3px solid var(--ink)}
+footer.f p,.f .fb p{color:var(--ink);opacity:.8}
+.f h5{color:var(--ink);opacity:.7}
+.f a:hover{color:var(--ink);text-decoration:underline}
+.f .logo i{background:var(--ink)}
